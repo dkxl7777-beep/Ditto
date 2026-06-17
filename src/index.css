@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Gaegu:wght@400;700&family=Nanum+Gothic:wght@400;700;800&family=Nanum+Pen+Script&family=Space+Grotesk:wght@500;700&display=swap');
+
+@theme {
+  --font-sans: "Nanum Gothic", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-gaegu: "Gaegu", "Inter", sans-serif;
+  --font-pen: "Nanum Pen Script", cursive, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+}
+
+body {
+  background-color: #F0F4F8;
+  color: #1e293b;
+}
+
+/* Custom scrollbar for friendly notebook styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f3f5;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Notebook pattern background lines (optional utility if we want a journal look) */
+.notebook-lines {
+  background-image: linear-gradient(#e2e8f0 1px, transparent 1px);
+  background-size: 100% 2rem;
+}
+

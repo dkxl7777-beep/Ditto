@@ -1,0 +1,6 @@
+{
+  "name": "디토 - 5학년 발표 마스터",
+  "description": "초등학교 5학년 학생들을 위해 발표 계획 수립, 대본 작성 및 PPT 구성을 도와주는 친절하고 명랑한 발표 AI 파트너 '디토'입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
